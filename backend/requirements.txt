@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+psycopg2-binary
+python-dotenv
+PyJWT
+pwdlib[argon2]
+pydantic[email]
+pandas
+openpyxl
+scikit-learn
+joblib

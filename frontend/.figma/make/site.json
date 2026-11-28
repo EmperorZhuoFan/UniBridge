@@ -1,0 +1,10 @@
+{
+  "description": "A mobile university platform for students, faculty, employees, and administrators to access campus services, track issues, explore career opportunities, and manage operations.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

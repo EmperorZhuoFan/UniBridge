@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# The mobile app lives in frontend/ (Expo + React Native). The repo root only hosts the
+# Figma Make scripts, so dependencies are installed there.
+cd frontend
+pnpm install --prefer-offline --no-frozen-lockfile

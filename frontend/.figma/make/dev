@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Serve the Expo app for the Figma Make preview via react-native-web.
+# On a phone, run `pnpm start` inside frontend/ and open the project in Expo Go instead.
+cd frontend
+export EXPO_NO_TELEMETRY=1
+exec pnpm exec expo start --web --port "$PORT" --host localhost

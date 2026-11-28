@@ -1,0 +1,47 @@
+backend/.env
+backend/.venv/
+frontend/.env
+frontend/.env.local
+frontend/node_modules/
+**/__pycache__/
+*.py[cod]
+backend/models/career_recommendation/*.joblib
+node_modules
+
+@'
+# Node.js
+node_modules/
+.expo/
+dist/
+web-build/
+npm-debug.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Build and cache files
+build/
+.cache/
+'@ | Set-Content -Encoding utf8 .gitignore

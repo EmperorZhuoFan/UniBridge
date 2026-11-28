@@ -1,0 +1,6 @@
+{
+  // Files whose changes trigger the install script + dev server restart.
+  "installOn": ["frontend/package.json"],
+  // Expo's Metro server watches the app sources itself; these need a restart.
+  "restartOn": ["frontend/app.json", "frontend/babel.config.js", "frontend/metro.config.js", "frontend/tailwind.config.js", "frontend/global.css", "frontend/.env*"]
+}
