@@ -427,13 +427,9 @@ export function Kpi({
     emerald: "bg-emerald-50 text-emerald-700",
     rose: "bg-rose-50 text-rose-600",
   };
-  const Tag = onClick ? "button" : "div";
-  return (
-    <Tag
-      type={onClick ? "button" : undefined}
-      onClick={onClick}
-      className={`rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-[0_1px_2px_rgb(15_23_42/0.04)] ${onClick ? "hover:border-slate-300 focus-visible:ring-4 focus-visible:ring-brand-100 focus-visible:outline-none" : ""}`}
-    >
+  const className = `rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-[0_1px_2px_rgb(15_23_42/0.04)] ${onClick ? "hover:border-slate-300 focus-visible:ring-4 focus-visible:ring-brand-100 focus-visible:outline-none" : ""}`;
+  const content = (
+    <>
       <View className={`grid size-8 place-items-center rounded-lg ${tones[tone]}`}>
         <Icon className="size-4" aria-hidden />
       </View>
@@ -442,7 +438,14 @@ export function Kpi({
       </Text>
       <Text className="text-[12px] leading-4 text-slate-500">{label}</Text>
       {note && <Text className="mt-1 text-[11.5px] leading-4 text-slate-400">{note}</Text>}
-    </Tag>
+    </>
+  );
+  return onClick ? (
+    <Pressable onPress={onClick} className={className}>
+      {content}
+    </Pressable>
+  ) : (
+    <View className={className}>{content}</View>
   );
 }
 
